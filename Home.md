@@ -14,23 +14,23 @@ Errors have 5 different possible levels of gravity:
 <table>
 <tbody>
 <tr>
-<td></td>
+<td><img src="https://i.imgur.com/HOawSzg.png" width="20" height="20"></td>
 <td><b>Critical</b></td>
 </tr>
 <tr>
-<td><img src="https://i.imgur.com/HOawSzg.png" width="20" height="20"></td>
+<td></td>
 <td>Conflicting metadata</code></td>
 <td>The QuickTime Color header defines <code>Color Primary / Transfer Function / Color Matrix</code> differently than one or more ProRes frames</td>
 </tr>
 
 <tr>
-<td><img src="https://i.imgur.com/HOawSzg.png" width="20" height="20"></td>
+<td></td>
 <td>Multiple color atoms</code></td>
 <td>More than one QuickTime <code>colr</code> atom has been detected</td>
 </tr>
 
 <tr>
-<td><img src="https://i.imgur.com/HOawSzg.png" width="20" height="20"></td>
+<td></td>
 <td>Unable to open file</code></td>
 <td>A file system error prevented opening and analyzing the file <em>(the detailed error will is specified)</em></td>
 </tr>
@@ -41,24 +41,24 @@ Errors have 5 different possible levels of gravity:
 <table>
 <tbody>
 <tr>
-<td></td>
+<td><img src="https://i.imgur.com/2FevZr2.png" width="20" height="20"></td>
 <td><b>Missing metadata</b></td>
 </tr>
 
 <tr>
-<td><img src="https://i.imgur.com/2FevZr2.png" width="20" height="20"></td>
+<td></td>
 <td>Incompatible file</code></td>
 <td>This file does not contain any ProRes frames, nor does it contain any QuickTime color information</td>
 </tr>
 
 <tr>
-<td><img src="https://i.imgur.com/2FevZr2.png" width="20" height="20"></td>
+<td></td>
 <td>No ProRes frames</code></td>
 <td>This file possibly contains QuickTime color information, however it does not contain any ProRes frames</td>
 </tr>
 
 <tr>
-<td><img src="https://i.imgur.com/2FevZr2.png" width="20" height="20"></td>
+<td></td>
 <td>No color atom</code></td>
 <td>This file does not contain any QuickTime "colr" atom</td>
 </tr>
@@ -70,24 +70,24 @@ Errors have 5 different possible levels of gravity:
 <tbody>
 
 <tr>
-<td></td>
+<td><img src="https://i.imgur.com/6NbKgRN.png" width="20" height="20"></td>
 <td><b>Informational</b></code></td>
 </tr>
 
 <tr>
-<td><img src="https://i.imgur.com/6NbKgRN.png" width="20" height="20"></td>
+<td></td>
 <td>Unknown color parameter type</code></td>
 <td>The color parameter type in the QuickTime "colr" atom is unknown <em>(the unknown type would be specified)</em></td>
 </tr>
 
 <tr>
-<td><img src="https://i.imgur.com/6NbKgRN.png" width="20" height="20"></td>
+<td></td>
 <td>More than one creator ID</td>
 <td>The ProRes frames specify multiple conflicting creator IDs</td>
 </tr>
 
 <tr>
-<td><img src="https://i.imgur.com/6NbKgRN.png" width="20" height="20"></td>
+<td></td>
 <td>Multiple resolutions</td>
 <td>The ProRes frames specify multiple conflicting resolutions</code></td>
 </tr>
