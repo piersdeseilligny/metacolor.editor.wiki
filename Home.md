@@ -18,7 +18,7 @@ Errors have 5 different possible levels of gravity:
 <td><b>Critical</b></td>
 </tr>
 <tr>
-<td></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
 <td>Conflicting metadata</code></td>
 <td>The QuickTime Color header defines <code>Color Primary / Transfer Function / Color Matrix</code> differently than one or more ProRes frames</td>
 </tr>
@@ -46,7 +46,7 @@ Errors have 5 different possible levels of gravity:
 </tr>
 
 <tr>
-<td></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
 <td>Incompatible file</code></td>
 <td>This file does not contain any ProRes frames, nor does it contain any QuickTime color information</td>
 </tr>
@@ -75,7 +75,7 @@ Errors have 5 different possible levels of gravity:
 </tr>
 
 <tr>
-<td></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
 <td>Unknown color parameter type</code></td>
 <td>The color parameter type in the QuickTime "colr" atom is unknown <em>(the unknown type would be specified)</em></td>
 </tr>
